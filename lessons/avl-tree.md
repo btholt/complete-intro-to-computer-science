@@ -45,7 +45,7 @@ unbalanced, right heavy, child is right heavy
 -> swap the values of nodes A and B
 -> make node B the left child of node A
 -> make node C the right child of node A
--> move node B's right child to its left child
+-> move B's left child to its right child
 (in this case they're both null)
 -> make node A's _original_ left child
 (which was null in this case) the left child of node B
